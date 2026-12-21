@@ -1,0 +1,42 @@
+name: Renovar token do Instagram
+
+# O token de longa duração vale 60 dias. Renovamos todo dia 1º e todo dia 15,
+# e gravamos um registro no repositório (o GitHub desliga agendamentos de repositórios sem atividade).
+on:
+  schedule:
+    - cron: "0 12 1,15 * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Renovar
+        id: renovar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python publicar.py renovar-token
+
+      - name: Salvar o token novo no segredo IG_TOKEN
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          NOVO: ${{ steps.renovar.outputs.token }}
+        run: gh secret set IG_TOKEN --repo "${{ github.repository }}" --body "$NOVO"
+
+      - name: Registrar atividade
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .ultima-renovacao
+          git config user.name "publicador-menomeia"
+          git config user.email "publicador-menomeia@users.noreply.github.com"
+          git add .ultima-renovacao
+          git commit -m "token renovado"
+          git push

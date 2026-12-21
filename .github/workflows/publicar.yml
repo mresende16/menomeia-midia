@@ -1,0 +1,44 @@
+name: Publicar no Instagram
+
+# A cada 15 minutos o GitHub confere a agenda e publica a próxima peça vencida.
+# Roda nos servidores do GitHub: funciona com o computador desligado.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Publicar a próxima peça vencida
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python publicar.py rodar
+
+      - name: Gravar agenda e fila
+        if: always()
+        run: |
+          git config user.name "publicador-menomeia"
+          git config user.email "publicador-menomeia@users.noreply.github.com"
+          git add -A fila agenda.json
+          if ! git diff --cached --quiet; then
+            git commit -m "publicador: agenda atualizada"
+            git pull --rebase
+            git push
+          fi

@@ -36,7 +36,8 @@ jobs:
         run: |
           git config user.name "publicador-menomeia"
           git config user.email "publicador-menomeia@users.noreply.github.com"
-          git add -A fila agenda.json
+          git add -A fila
+          if [ -f agenda.json ]; then git add agenda.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "publicador: agenda atualizada"
             git pull --rebase

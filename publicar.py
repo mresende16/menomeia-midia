@@ -131,8 +131,9 @@ def enviar(msg):
     """Grava fila + agenda no GitHub. Na nuvem o próprio workflow faz isso no fim."""
     if NA_NUVEM:
         return
-    git("add", "-A", "fila", "agenda.json")
-    if not git("status", "--porcelain", "fila", "agenda.json").strip():
+    caminhos = ["fila"] + (["agenda.json"] if AGENDA.is_file() else [])
+    git("add", "-A", *caminhos)
+    if not git("status", "--porcelain", *caminhos).strip():
         return
     git("commit", "-q", "-m", msg)
     git("pull", "-q", "--rebase")

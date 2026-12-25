@@ -44,7 +44,18 @@ FUSO = ZoneInfo(CONFIG["fuso"])
 FILA = AQUI / "fila"
 AGENDA = AQUI / "agenda.json"
 CRED = Path.home() / ".config" / "menomeia" / "meta.env"
-API = f"https://graph.instagram.com/{os.environ.get('IG_API_VERSAO', CONFIG.get('api_versao', 'v23.0'))}"
+VERSAO = os.environ.get('IG_API_VERSAO', CONFIG.get('api_versao', 'v23.0'))
+API = f"https://graph.instagram.com/{VERSAO}"          # token do login do Instagram (IGAA...)
+API_FB = f"https://graph.facebook.com/{VERSAO}"        # token de usuário do sistema (EAA...), login unificado
+
+
+def token_sistema(token):
+    """Token de usuário do sistema (portfólio empresarial): começa com EAA, usa graph.facebook.com e não expira."""
+    return bool(token) and token.startswith("EAA")
+
+
+def base_api(token):
+    return API_FB if token_sistema(token) else API
 NA_NUVEM = os.environ.get("GITHUB_ACTIONS") == "true"
 EXT_IMG = {".jpg", ".jpeg", ".png", ".webp"}
 EXT_VID = {".mp4", ".mov"}
@@ -93,7 +104,7 @@ def api(metodo, caminho, dados=None, token=None, final=False):
     """Chamada à API. O token vai no corpo/consulta e nunca é impresso."""
     dados = dict(dados or {})
     dados["access_token"] = token
-    url = f"{API}/{caminho.lstrip('/')}"
+    url = f"{base_api(token)}/{caminho.lstrip('/')}"
     if metodo == "GET":
         req = urllib.request.Request(url + "?" + urllib.parse.urlencode(dados), method="GET")
     else:
@@ -115,6 +126,12 @@ def api(metodo, caminho, dados=None, token=None, final=False):
 
 
 def conta(c):
+    if token_sistema(c["IG_TOKEN"]):
+        if not c.get("IG_USER_ID"):
+            sys.exit("Token de usuário do sistema: defina também IG_USER_ID (ID da conta do Instagram).")
+        eu = api("GET", c["IG_USER_ID"], {"fields": "username,name"}, c["IG_TOKEN"])
+        eu["account_type"] = "profissional"
+        return c["IG_USER_ID"], eu
     eu = api("GET", "me", {"fields": "user_id,username,account_type"}, c["IG_TOKEN"])
     return eu.get("user_id") or eu.get("id"), eu
 
@@ -357,6 +374,8 @@ def cmd_testar():
 def cmd_renovar():
     """Renova o token. Na nuvem, grava o token novo em GITHUB_OUTPUT (mascarado) para o workflow salvar."""
     c = ler_cred()
+    if token_sistema(c["IG_TOKEN"]):
+        return print("Token de usuário do sistema: não expira, nada a renovar.")
     url = "https://graph.instagram.com/refresh_access_token?" + urllib.parse.urlencode(
         {"grant_type": "ig_refresh_token", "access_token": c["IG_TOKEN"]})
     try:

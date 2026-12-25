@@ -27,6 +27,7 @@ jobs:
         run: python publicar.py renovar-token
 
       - name: Salvar o token novo no segredo IG_TOKEN
+        if: steps.renovar.outputs.token != ''
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
           NOVO: ${{ steps.renovar.outputs.token }}

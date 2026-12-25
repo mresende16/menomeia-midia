@@ -1,0 +1,106 @@
+{
+  "pecas": [
+    {
+      "id": "003",
+      "tipo": "carrossel",
+      "arquivos": [
+        "003/S01.jpg",
+        "003/S02.jpg",
+        "003/S03.jpg",
+        "003/S04.jpg",
+        "003/S05.jpg",
+        "003/S06.jpg",
+        "003/S07.jpg",
+        "003/S08.jpg"
+      ],
+      "legenda": "Primeiro concurso da ANPD: 50 vagas imediatas, R$ 17.726,42 e uma área que aceita qualquer formação.\nNo carrossel: o cargo, as 4 áreas, as vagas, o prazo e o detalhe do curso de formação.\nFonte: edital do Cebraspe e site da ANPD. Confira tudo no edital antes de se inscrever.\nCapa ilustrada com IA.\nMarca o amigo que vive falando de LGPD.\n\n#concursopublico #concursos #concurseiro #estudarparaconcurso #editalaberto",
+      "quando": "2026-12-26T12:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "002",
+      "tipo": "carrossel",
+      "arquivos": [
+        "002/S01.jpg",
+        "002/S02.jpg",
+        "002/S03.jpg",
+        "002/S04.jpg",
+        "002/S05.jpg",
+        "002/S06.jpg",
+        "002/S07.jpg",
+        "002/S08.jpg"
+      ],
+      "legenda": "O edital da Receita Federal saiu: 146 vagas para Auditor-Fiscal e Analista-Tributário, banca FGV.\nNo carrossel: os dois cargos, prazo, taxa, como é a seleção e a novidade do programa.\nFonte: edital e site oficial da Receita Federal. Confira tudo no edital antes de se inscrever.\nCapa ilustrada com IA.\nMarque quem vai tentar a Receita com você.\n\n#concursopublico #concursos #concurseiro #estudarparaconcurso #editalaberto",
+      "quando": "2026-12-27T12:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "004",
+      "tipo": "carrossel",
+      "arquivos": [
+        "004/S01.jpg",
+        "004/S02.jpg",
+        "004/S03.jpg",
+        "004/S04.jpg",
+        "004/S05.jpg",
+        "004/S06.jpg",
+        "004/S07.jpg",
+        "004/S08.jpg",
+        "004/S09.jpg"
+      ],
+      "legenda": "Edital saiu e você começou agora? Esses 5 erros fazem a gente estudar muito e render pouco.\nNo carrossel: cada erro, como corrigir e um checklist pra semana.\nCapa ilustrada com IA.\nSalve e monte seu ciclo hoje.\n\n#concursopublico #concurseiro #metododeestudo #rotinadeestudos #estudarparaconcurso",
+      "quando": "2026-12-28T12:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "005",
+      "tipo": "carrossel",
+      "arquivos": [
+        "005/S01.jpg",
+        "005/S02.jpg",
+        "005/S03.jpg",
+        "005/S04.jpg",
+        "005/S05.jpg",
+        "005/S06.jpg",
+        "005/S07.jpg",
+        "005/S08.jpg"
+      ],
+      "legenda": "Qual desses concurseiros é você? Tem do Colecionador de PDF ao Constante.\nEu já fui o 1, o 2 e o 4. Hoje tento ser o 6.\nCapa ilustrada com IA.\nComenta o número do seu tipo.\n\n#concursopublico #concurseiro #humorconcurseiro #vidadeconcurseiro #estudarparaconcurso",
+      "quando": "2026-12-29T12:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "006",
+      "tipo": "carrossel",
+      "arquivos": [
+        "006/S01.jpg",
+        "006/S02.jpg",
+        "006/S03.jpg",
+        "006/S04.jpg",
+        "006/S05.jpg",
+        "006/S06.jpg",
+        "006/S07.jpg",
+        "006/S08.jpg",
+        "006/S09.jpg"
+      ],
+      "legenda": "Edital saiu? As primeiras 48 horas decidem se você começa organizado ou perdido.\nNo carrossel: 5 passos, das datas ao ciclo de estudo da semana.\nCapa ilustrada com IA.\nSalve pro próximo edital.\n\n#concursopublico #concurseiro #edital #metododeestudo #estudarparaconcurso",
+      "quando": "2026-12-30T12:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    }
+  ]
+}

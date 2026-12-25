@@ -101,6 +101,19 @@
       "tentativas": 0,
       "media_id": null,
       "erro": null
+    },
+    {
+      "id": "007",
+      "tipo": "reel",
+      "arquivos": [
+        "007.mp4"
+      ],
+      "legenda": "Missão Nomeação · Parte 1: 60 dias 📚\n\nSaiu o edital, faltam 60 dias pra prova. A Lu tem 12 matérias e só 2 horas por noite pra estudar.\n\nO que a Lu faz?\nA) Monta um ciclo com as 12 matérias\nB) Foca só nas 3 de maior peso\n\nComenta A ou B 👇 A mais votada vira a parte 2.\nSegue pra estudar junto com ela.\n\nHistória fictícia. Narração com voz de IA.\n\n#concursopublico #concurseiro #estudarparaconcurso #historiaanimada #rotinadeestudos",
+      "quando": "2026-12-26T19:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
     }
   ]
 }

@@ -113,7 +113,7 @@ def salvar(st):
     ESTADO.write_text(json.dumps(st, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
-def midias(ig, tok, limite=25):
+def midias(ig, tok, limite=50):
     r = P.api("GET", f"{ig}/media", {"fields": "id,timestamp,comments_count,media_product_type,caption", "limit": limite}, tok)
     return r.get("data", [])
 

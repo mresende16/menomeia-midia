@@ -184,12 +184,17 @@ def ler_fila():
                 pecas[p.name] = {"tipo": "carrossel", "arquivos": [x.relative_to(FILA).as_posix() for x in itens]}
             else:
                 print(f"  aviso: carrossel {p.name} precisa ter de 2 a 10 imagens/vídeos (tem {len(itens)})")
+        elif ".capa." in p.name.lower():
+            continue  # capa de Reel: entra junto com o NNN.mp4 (veja abaixo)
         elif p.suffix.lower() in EXT_IMG | EXT_VID:
             base = p.name.split(".")[0]
             story = ".story." in p.name.lower()
             tipo = "story" if story else ("reel" if p.suffix.lower() in EXT_VID else "foto")
             pecas[base + ("-story" if story else "")] = {"tipo": tipo, "arquivos": [p.name]}
     for pid, peca in pecas.items():
+        capa = FILA / f"{pid}.capa.jpg"
+        if peca["tipo"] == "reel" and capa.is_file():
+            peca["capa"] = capa.name
         leg = FILA / f"{pid.removesuffix('-story')}.txt"
         peca["legenda"] = leg.read_text(encoding="utf-8").strip() if leg.is_file() and peca["tipo"] != "story" else ""
     return pecas
@@ -210,7 +215,7 @@ def no_ar(url):
 def tirar_da_fila(peca):
     """Depois de publicar: apaga a mídia e a legenda da fila (o envio grava a remoção no GitHub)."""
     pid = peca["id"].removesuffix("-story")
-    for arq in peca["arquivos"]:
+    for arq in peca["arquivos"] + ([peca["capa"]] if peca.get("capa") else []):
         (FILA / arq).unlink(missing_ok=True)
     if peca["tipo"] == "carrossel":
         shutil.rmtree(FILA / pid, ignore_errors=True)
@@ -302,8 +307,10 @@ def item_dados(url, extra=None):
 def publicar(peca, urls, tok, ig):
     tipo, leg = peca["tipo"], peca.get("legenda", "")
     if tipo == "reel":
-        cont = api("POST", f"{ig}/media", {"media_type": "REELS", "video_url": urls[0], "caption": leg,
-                                           "share_to_feed": "true"}, tok)["id"]
+        dados = {"media_type": "REELS", "video_url": urls[0], "caption": leg, "share_to_feed": "true"}
+        if peca.get("capa"):
+            dados["cover_url"] = url_de(peca["capa"])  # capa própria no feed e na grade do perfil
+        cont = api("POST", f"{ig}/media", dados, tok)["id"]
     elif tipo == "foto":
         cont = api("POST", f"{ig}/media", {"image_url": urls[0], "caption": leg}, tok)["id"]
     elif tipo == "story":  # imagem ou vídeo, sempre com media_type=STORIES
@@ -330,12 +337,13 @@ def cmd_rodar(seco=False):
     p = vencidas[0]
     print(f"{agora:%d/%m %H:%M} {p['id']} ({p['tipo']}){' [SECO]' if seco else ''}")
     urls = [url_de(a) for a in p["arquivos"]]
+    extras = [url_de(p["capa"])] if p.get("capa") else []
     if seco:
         for u in urls:
             print(f"  {'no ar' if no_ar(u) else 'AINDA NÃO ESTÁ NO AR'}: {u}")
         return print("  legenda:", (p.get("legenda") or "(sem legenda)")[:80])
     try:
-        fora = [u for u in urls if not no_ar(u)]
+        fora = [u for u in urls + extras if not no_ar(u)]
         if fora:
             raise Falha(f"mídia ainda não está no GitHub Pages: {fora[0]}")
         c = ler_cred()

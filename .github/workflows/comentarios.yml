@@ -4,6 +4,8 @@ name: Responder comentários
 # Dúvidas ficam para resposta humana (python comentarios.py pendentes, no computador).
 # O log é público: o script nunca imprime nome nem texto de quem comentou.
 on:
+  schedule:
+    - cron: "7,37 * * * *"   # a cada 30 min
   workflow_dispatch:
     inputs:
       modo:

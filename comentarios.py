@@ -61,7 +61,18 @@ def so_emoji(t):
     return bool(s) and not re.search(r"\w", s)
 
 
-def classificar(texto):
+VAZIAS = {"a", "o", "as", "os", "de", "da", "do", "com", "e", "so", "nas", "nos", "na", "no", "um", "uma", "pra", "para"}
+
+
+def opcoes_da_legenda(legenda):
+    """{'A': {'monta', 'ciclo', ...}, 'B': {...}} a partir das linhas 'A) ...' e 'B) ...' da legenda."""
+    ops = {}
+    for letra, txt in re.findall(r"^\s*([AB])\)\s*(.+)$", legenda or "", re.M):
+        ops[letra] = {w for w in re.findall(r"\w+", norm(txt)) if len(w) > 2 and w not in VAZIAS}
+    return ops
+
+
+def classificar(texto, ops=None):
     t = norm(texto)
     sem_emoji = re.sub(r"[^\w\s?!.,()\[\]]", "", t).strip()
     if re.search(r"\bmapas?\b", t) and len(t) <= 80:
@@ -69,6 +80,15 @@ def classificar(texto):
     m = RE_VOTO.match(sem_emoji)
     if m and len(sem_emoji) <= 30:
         return "voto", m.group(1).upper()
+    if ops and "?" not in t and len(sem_emoji) <= 60:
+        palavras = set(re.findall(r"\w+", sem_emoji))
+        m = re.match(r"^(?:eu\s+)?(?:voto|vou de|escolho|fico com|letra|opcao)?\s*[(\[]?([ab])\b", sem_emoji)
+        if m and ops.get(m.group(1).upper(), set()) & palavras:
+            return "voto", m.group(1).upper()  # "A ciclo com as 12"
+        hits = {k: len(v & palavras) for k, v in ops.items()}
+        melhor = max(hits, key=hits.get) if hits else None
+        if melhor and hits[melhor] >= min(2, len(ops[melhor])) and hits[melhor] > 0 and list(hits.values()).count(hits[melhor]) == 1:
+            return "voto", melhor  # "tô dentro" sem a letra
     if PERGUNTA.search(t):
         return "pendente", None
     if so_emoji(texto) or (len(t) <= 120 and any(e in t for e in ELOGIOS)):
@@ -91,7 +111,7 @@ def salvar(st):
 
 
 def midias(ig, tok, limite=25):
-    r = P.api("GET", f"{ig}/media", {"fields": "id,timestamp,comments_count,media_product_type", "limit": limite}, tok)
+    r = P.api("GET", f"{ig}/media", {"fields": "id,timestamp,comments_count,media_product_type,caption", "limit": limite}, tok)
     return r.get("data", [])
 
 
@@ -174,9 +194,11 @@ def cmd_rodar():
             continue
         if datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")) < limite - timedelta(days=30):
             continue
+        ops = opcoes_da_legenda(m.get("caption"))
         for cm in comentarios(m["id"], tok):
             cid = cm["id"]
-            if cid in st["vistos"] or (cm.get("username") or "").lower() == eu_nome:
+            antes = st["vistos"].get(cid, {}).get("acao")
+            if (antes and antes != "pendente") or (cm.get("username") or "").lower() == eu_nome:
                 continue
             if datetime.fromisoformat(cm["timestamp"].replace("+0000", "+00:00")) < limite:
                 st["vistos"][cid] = {"acao": "antigo"}
@@ -184,7 +206,9 @@ def cmd_rodar():
             if any((r.get("username") or "").lower() == eu_nome for r in (cm.get("replies") or {}).get("data", [])):
                 st["vistos"][cid] = {"acao": "ja_respondido"}
                 continue
-            tipo, letra = classificar(cm.get("text") or "")
+            tipo, letra = classificar(cm.get("text") or "", ops)
+            if antes == "pendente" and tipo == "pendente":
+                continue
             reg = {"acao": tipo, "media": m["id"], "quando": datetime.now(timezone.utc).isoformat(timespec="minutes")}
             if tipo == "pendente":
                 st["vistos"][cid] = reg

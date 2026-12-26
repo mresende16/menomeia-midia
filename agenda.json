@@ -1557,9 +1557,9 @@
       "legenda": "",
       "quando": "2026-12-26T16:50:00-03:00",
       "estado": "pendente",
-      "tentativas": 0,
+      "tentativas": 1,
       "media_id": null,
-      "erro": null
+      "erro": "HTTP 502"
     },
     {
       "id": "115-story",

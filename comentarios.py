@@ -43,6 +43,8 @@ MAPA_DM = (
     "⭐ Combo com os 3, R$ 39,90: " + LOJA + "/combo/\n"
     "📘 Português por Banca (20 mapas), R$ 19,90: " + LOJA + "/portugues/\n"
     "📗 Matemática e Raciocínio Lógico (18 mapas), R$ 19,90: " + LOJA + "/matematica/\n"
+    "💻 Informática por Banca (20 mapas), R$ 19,90: " + LOJA + "/informatica/\n"
+    "🃏 Flashcards de Revisão (120 cartões), R$ 19,90: " + LOJA + "/flashcards/\n"
     "📙 Raio-X das Bancas, R$ 9,90: " + LOJA + "/bancas/\n\n"
     "Qualquer dúvida, é só responder aqui. Bons estudos! 💛"
 )

@@ -157,6 +157,989 @@
       "media_id": "18065951843547006",
       "erro": null,
       "publicado": "2026-12-25T21:27:55.259682-03:00"
+    },
+    {
+      "id": "011-story",
+      "tipo": "story",
+      "arquivos": [
+        "011.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T09:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "012-story",
+      "tipo": "story",
+      "arquivos": [
+        "012.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T10:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "013-story",
+      "tipo": "story",
+      "arquivos": [
+        "013.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T11:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "014-story",
+      "tipo": "story",
+      "arquivos": [
+        "014.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T12:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "015-story",
+      "tipo": "story",
+      "arquivos": [
+        "015.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T14:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "016-story",
+      "tipo": "story",
+      "arquivos": [
+        "016.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T15:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "017-story",
+      "tipo": "story",
+      "arquivos": [
+        "017.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T16:50:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "018-story",
+      "tipo": "story",
+      "arquivos": [
+        "018.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T18:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "019-story",
+      "tipo": "story",
+      "arquivos": [
+        "019.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T19:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "020-story",
+      "tipo": "story",
+      "arquivos": [
+        "020.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-27T21:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "021-story",
+      "tipo": "story",
+      "arquivos": [
+        "021.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T09:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "022-story",
+      "tipo": "story",
+      "arquivos": [
+        "022.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T10:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "023-story",
+      "tipo": "story",
+      "arquivos": [
+        "023.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T11:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "024-story",
+      "tipo": "story",
+      "arquivos": [
+        "024.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T12:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "025-story",
+      "tipo": "story",
+      "arquivos": [
+        "025.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T14:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "026-story",
+      "tipo": "story",
+      "arquivos": [
+        "026.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T15:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "027-story",
+      "tipo": "story",
+      "arquivos": [
+        "027.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T16:50:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "028-story",
+      "tipo": "story",
+      "arquivos": [
+        "028.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T18:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "029-story",
+      "tipo": "story",
+      "arquivos": [
+        "029.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T19:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "030-story",
+      "tipo": "story",
+      "arquivos": [
+        "030.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-28T21:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "031-story",
+      "tipo": "story",
+      "arquivos": [
+        "031.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T09:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "032-story",
+      "tipo": "story",
+      "arquivos": [
+        "032.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T10:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "033-story",
+      "tipo": "story",
+      "arquivos": [
+        "033.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T11:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "034-story",
+      "tipo": "story",
+      "arquivos": [
+        "034.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T12:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "035-story",
+      "tipo": "story",
+      "arquivos": [
+        "035.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T14:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "036-story",
+      "tipo": "story",
+      "arquivos": [
+        "036.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T15:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "037-story",
+      "tipo": "story",
+      "arquivos": [
+        "037.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T16:50:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "038-story",
+      "tipo": "story",
+      "arquivos": [
+        "038.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T18:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "039-story",
+      "tipo": "story",
+      "arquivos": [
+        "039.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T19:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "040-story",
+      "tipo": "story",
+      "arquivos": [
+        "040.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-29T21:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "041-story",
+      "tipo": "story",
+      "arquivos": [
+        "041.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T09:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "042-story",
+      "tipo": "story",
+      "arquivos": [
+        "042.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T10:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "043-story",
+      "tipo": "story",
+      "arquivos": [
+        "043.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T11:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "044-story",
+      "tipo": "story",
+      "arquivos": [
+        "044.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T12:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "045-story",
+      "tipo": "story",
+      "arquivos": [
+        "045.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T14:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "046-story",
+      "tipo": "story",
+      "arquivos": [
+        "046.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T15:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "047-story",
+      "tipo": "story",
+      "arquivos": [
+        "047.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T16:50:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "048-story",
+      "tipo": "story",
+      "arquivos": [
+        "048.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T18:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "049-story",
+      "tipo": "story",
+      "arquivos": [
+        "049.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T19:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "050-story",
+      "tipo": "story",
+      "arquivos": [
+        "050.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-30T21:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "051-story",
+      "tipo": "story",
+      "arquivos": [
+        "051.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T09:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "052-story",
+      "tipo": "story",
+      "arquivos": [
+        "052.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T10:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "053-story",
+      "tipo": "story",
+      "arquivos": [
+        "053.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T11:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "054-story",
+      "tipo": "story",
+      "arquivos": [
+        "054.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T12:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "055-story",
+      "tipo": "story",
+      "arquivos": [
+        "055.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T14:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "056-story",
+      "tipo": "story",
+      "arquivos": [
+        "056.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T15:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "057-story",
+      "tipo": "story",
+      "arquivos": [
+        "057.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T16:50:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "058-story",
+      "tipo": "story",
+      "arquivos": [
+        "058.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T18:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "059-story",
+      "tipo": "story",
+      "arquivos": [
+        "059.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T19:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "060-story",
+      "tipo": "story",
+      "arquivos": [
+        "060.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2026-12-31T21:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "061-story",
+      "tipo": "story",
+      "arquivos": [
+        "061.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T09:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "062-story",
+      "tipo": "story",
+      "arquivos": [
+        "062.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T10:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "063-story",
+      "tipo": "story",
+      "arquivos": [
+        "063.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T11:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "064-story",
+      "tipo": "story",
+      "arquivos": [
+        "064.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T12:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "065-story",
+      "tipo": "story",
+      "arquivos": [
+        "065.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T14:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "066-story",
+      "tipo": "story",
+      "arquivos": [
+        "066.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T15:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "067-story",
+      "tipo": "story",
+      "arquivos": [
+        "067.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T16:50:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "068-story",
+      "tipo": "story",
+      "arquivos": [
+        "068.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T18:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "069-story",
+      "tipo": "story",
+      "arquivos": [
+        "069.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T19:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "070-story",
+      "tipo": "story",
+      "arquivos": [
+        "070.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-01T21:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "071-story",
+      "tipo": "story",
+      "arquivos": [
+        "071.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T09:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "072-story",
+      "tipo": "story",
+      "arquivos": [
+        "072.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T10:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "073-story",
+      "tipo": "story",
+      "arquivos": [
+        "073.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T11:20:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "074-story",
+      "tipo": "story",
+      "arquivos": [
+        "074.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T12:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "075-story",
+      "tipo": "story",
+      "arquivos": [
+        "075.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T14:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "076-story",
+      "tipo": "story",
+      "arquivos": [
+        "076.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T15:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "077-story",
+      "tipo": "story",
+      "arquivos": [
+        "077.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T16:50:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "078-story",
+      "tipo": "story",
+      "arquivos": [
+        "078.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T18:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "079-story",
+      "tipo": "story",
+      "arquivos": [
+        "079.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T19:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "080-story",
+      "tipo": "story",
+      "arquivos": [
+        "080.story.jpg"
+      ],
+      "legenda": "",
+      "quando": "2027-01-02T21:30:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "081",
+      "tipo": "reel",
+      "arquivos": [
+        "081.mp4"
+      ],
+      "legenda": "Inscrições abertas: quem fecha primeiro ⏳\n\n1️⃣ Receita Federal: isenção da taxa até as 16h de 5/1/2027 (inscrição até 4/2)\n2️⃣ Defensoria do DF: até 7/1/2027\n3️⃣ CONFEF: até as 23h de 11/1/2027\n4️⃣ IF Fluminense: até 18/1/2027\n5️⃣ ANPD: de 28/12/2026 até as 18h de 25/1/2027\n\nSalva e manda pra quem vai fazer 👇\n\nComenta MAPA que eu te mando 3 mapas mentais grátis 📩\nFontes: editais da Receita Federal (FGV), DPDF (ACCESS), CONFEF (Quadrix), IFF (AOCP) e ANPD (Cebraspe). Confira tudo no edital.\n\n#concursopublico #concurseiro #concursos #estudarparaconcurso #editalaberto",
+      "quando": "2026-12-27T07:40:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null,
+      "capa": "081.capa.jpg"
+    },
+    {
+      "id": "082",
+      "tipo": "carrossel",
+      "arquivos": [
+        "082/S01.jpg",
+        "082/S02.jpg",
+        "082/S03.jpg",
+        "082/S04.jpg",
+        "082/S05.jpg",
+        "082/S06.jpg",
+        "082/S07.jpg"
+      ],
+      "legenda": "O calendário das provas do 1º semestre de 2027 🗓️\n\n21/2 · Defensoria do DF (inscrição até 7/1)\n7/3 · CONFEF (até 11/1)\n21/3 · Receita Federal (até 4/2; isenção até 5/1)\n4/4 · IF Fluminense (até 18/1)\n18/4 · ANPD (até 25/1)\n\nDatas previstas nos editais: podem mudar, confira sempre.\nSalva e manda pra quem vai fazer junto 👇\n\nComenta MAPA que eu te mando 3 mapas mentais grátis 📩\nFontes: editais da DPDF, CONFEF, Receita Federal, IFF e ANPD.\n\n#concursopublico #concurseiro #concursos #estudarparaconcurso #editalaberto",
+      "quando": "2026-12-31T12:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "083",
+      "tipo": "carrossel",
+      "arquivos": [
+        "083/S01.jpg",
+        "083/S02.jpg",
+        "083/S03.jpg",
+        "083/S04.jpg",
+        "083/S05.jpg",
+        "083/S06.jpg"
+      ],
+      "legenda": "Seu plano de janeiro em 4 semanas 🎯\n\nSemana 1: alvo e diagnóstico (edital anterior + um simulado)\nSemana 2: o ciclo com os pesos da prova\nSemana 3: questões da banca e caderno de erros\nSemana 4: revisão em 1, 7 e 30 dias e simulado com tempo real\n\nComenta \"tô dentro\" 👇\n\nComenta MAPA que eu te mando 3 mapas mentais grátis 📩\n\n#concursopublico #concurseiro #concursos #estudarparaconcurso #editalaberto #planodeestudos #metas2027",
+      "quando": "2027-01-01T12:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
+    },
+    {
+      "id": "084",
+      "tipo": "carrossel",
+      "arquivos": [
+        "084/S01.jpg",
+        "084/S02.jpg",
+        "084/S03.jpg",
+        "084/S04.jpg",
+        "084/S05.jpg",
+        "084/S06.jpg",
+        "084/S07.jpg",
+        "084/S08.jpg",
+        "084/S09.jpg",
+        "084/S10.jpg"
+      ],
+      "legenda": "Certo ou errado? 4 pegadinhas de concurso 🧠\n\n1. \"Vou à Brasília\": ERRADO (volto de Brasília → vou a Brasília)\n2. +20% e −20% volta ao início: ERRADO (1,2 × 0,8 = 0,96)\n3. Cadastro de reserva garante a nomeação: ERRADO\n4. \"Assisti o jogo\" (ver): ERRADO, assisti ao jogo\n\nQuantas você acertou? Comenta de 0 a 4 👇\n\nComenta MAPA que eu te mando 3 mapas mentais grátis 📩\n\n#concursopublico #concurseiro #concursos #estudarparaconcurso #editalaberto #portugues #matematica",
+      "quando": "2027-01-02T12:00:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null
     }
   ]
 }

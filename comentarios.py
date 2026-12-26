@@ -38,10 +38,12 @@ MAPA_PUBLICO = [
 MAPA_DM = (
     "Oi! Aqui está a sua amostra grátis com 3 mapas mentais do Me Nomeia: crase, porcentagem "
     "e a conta do chute no Cebraspe 👇\n{link}\n\n"
-    "Os materiais completos estão saindo: Mapas Mentais de Português por Banca (20 mapas), "
-    "de Matemática e Raciocínio Lógico por Banca (18 mapas) e o Raio-X das Bancas "
-    "(FGV, Cebraspe, FCC e Vunesp).\n\n"
-    "Quer que eu te avise quando sair? Responde SIM aqui. 💛"
+    "Se gostar, os materiais completos já estão na Hotmart:\n"
+    "📘 Português por Banca (20 mapas), R$ 19,90: https://pay.hotmart.com/Y109194822T\n"
+    "📗 Matemática e Raciocínio Lógico por Banca (18 mapas), R$ 19,90: https://pay.hotmart.com/J109194885T\n"
+    "📙 Raio-X das Bancas (FGV, Cebraspe, FCC e Vunesp), R$ 9,90: https://pay.hotmart.com/K109194913G\n"
+    "⭐ Combo com os 3, R$ 39,90: https://pay.hotmart.com/R109194945K\n\n"
+    "Qualquer dúvida, é só responder aqui. Bons estudos! 💛"
 )
 ELOGIOS = ("top", "otimo", "otima", "amei", "adorei", "show", "parabens", "massa", "incrivel", "muito bom",
            "muito boa", "obrigad", "valeu", "perfeito", "sensacional", "excelente", "demais", "ajudou", "maravilh")

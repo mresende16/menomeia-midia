@@ -343,8 +343,11 @@ def cmd_rodar(seco=False):
         for u in urls:
             print(f"  {'no ar' if no_ar(u) else 'AINDA NÃO ESTÁ NO AR'}: {u}")
         return print("  legenda:", (p.get("legenda") or "(sem legenda)")[:80])
+    fora = [u for u in urls + extras if not no_ar(u)]
+    if fora and agora - datetime.fromisoformat(p["quando"]) < timedelta(minutes=40):
+        # o GitHub Pages leva alguns minutos para pôr a mídia no ar: espera sem gastar tentativa
+        return print(f"  aguardando a mídia subir no GitHub Pages: {fora[0]}")
     try:
-        fora = [u for u in urls + extras if not no_ar(u)]
         if fora:
             raise Falha(f"mídia ainda não está no GitHub Pages: {fora[0]}")
         c = ler_cred()

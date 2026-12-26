@@ -40,6 +40,7 @@ MAPA_DM = (
     "Oi! Aqui está a sua amostra grátis com 3 mapas mentais do Me Nomeia: crase, porcentagem "
     "e a conta do chute no Cebraspe 👇\n{link}\n\n"
     "Se gostar, os materiais completos estão aqui:\n"
+    "🏛️ Apostila Prefeitura de Contagem (155 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-contagem/\n"
     "⭐ Combo com os 3, R$ 39,90: " + LOJA + "/combo/\n"
     "📘 Português por Banca (20 mapas), R$ 19,90: " + LOJA + "/portugues/\n"
     "📗 Matemática e Raciocínio Lógico (18 mapas), R$ 19,90: " + LOJA + "/matematica/\n"

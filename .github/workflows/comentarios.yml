@@ -1,0 +1,48 @@
+name: Responder comentários
+
+# Lê os comentários dos posts e responde votos A/B e elogios; quem comenta MAPA recebe a amostra no direct.
+# Dúvidas ficam para resposta humana (python comentarios.py pendentes, no computador).
+# O log é público: o script nunca imprime nome nem texto de quem comentou.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "testar (só lê) ou rodar (responde)"
+        default: testar
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comentarios
+  cancel-in-progress: false
+
+jobs:
+  comentarios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Comentários
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python comentarios.py ${{ github.event.inputs.modo || 'rodar' }}
+
+      - name: Gravar o que já foi respondido
+        if: always()
+        run: |
+          git config user.name "publicador-menomeia"
+          git config user.email "publicador-menomeia@users.noreply.github.com"
+          if [ -f comentarios.json ]; then git add comentarios.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "comentarios: rodada"
+            git pull --rebase
+            git push
+          fi

@@ -1,6 +1,8 @@
 name: Publicar no Instagram
 
-# A cada 15 minutos o GitHub confere a agenda e publica a próxima peça vencida.
+# Plantão: o job fica ligado ~5h30 publicando cada peça no minuto marcado e, ao terminar,
+# chama o próximo plantão. O agendamento do GitHub ("a cada 15 min") atrasa horas em
+# repositório pouco movimentado, então ele serve só de reserva para religar o plantão.
 # Roda nos servidores do GitHub: funciona com o computador desligado.
 on:
   schedule:
@@ -9,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: publicar
@@ -17,7 +20,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -25,17 +28,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Publicar a próxima peça vencida
+      - name: Plantão de publicação
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python publicar.py rodar
+        run: |
+          git config user.name "publicador-menomeia"
+          git config user.email "publicador-menomeia@users.noreply.github.com"
+          python publicar.py vigiar 330
 
       - name: Gravar agenda e fila
         if: always()
         run: |
-          git config user.name "publicador-menomeia"
-          git config user.email "publicador-menomeia@users.noreply.github.com"
           git add -A fila
           if [ -f agenda.json ]; then git add agenda.json; fi
           if ! git diff --cached --quiet; then
@@ -43,3 +47,9 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - name: Chamar o próximo plantão
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publicar.yml --ref main

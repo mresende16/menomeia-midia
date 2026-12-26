@@ -16,6 +16,7 @@ Comandos
   python publicar.py planejar          agenda as peças novas da fila e envia para o GitHub
   python publicar.py status            mostra a agenda
   python publicar.py rodar [--seco]    publica a próxima peça vencida (--seco: só simula)
+  python publicar.py vigiar [MIN]      (na nuvem) plantão de MIN minutos publicando no horário
   python publicar.py agora ID          antecipa uma peça para "agora" (e envia a agenda)
   python publicar.py repetir ID        volta uma peça com falha/incerta para pendente
   python publicar.py renovar-token     renova o token de longa duração (vale 60 dias)
@@ -366,6 +367,49 @@ def cmd_rodar(seco=False):
         sys.exit(1)  # deixa a rodada vermelha no GitHub (e o GitHub avisa por e-mail)
 
 
+def gravar_nuvem(msg):
+    """Na nuvem, dentro do vigia: grava fila + agenda no GitHub depois de cada peça."""
+    git("add", "-A", "fila", "agenda.json", checar=False)
+    if subprocess.run(["git", "-C", str(AQUI), "diff", "--cached", "--quiet"]).returncode == 0:
+        return
+    git("commit", "-q", "-m", msg, checar=False)
+    for _ in range(4):
+        r = subprocess.run(["git", "-C", str(AQUI), "pull", "-q", "--rebase"], capture_output=True, text=True)
+        if r.returncode != 0:
+            subprocess.run(["git", "-C", str(AQUI), "rebase", "--abort"], capture_output=True)
+            print(f"  pull falhou: {r.stderr.strip()[:200]}")
+        elif subprocess.run(["git", "-C", str(AQUI), "push", "-q"], capture_output=True).returncode == 0:
+            return
+        time.sleep(10)
+    print("  AVISO: não consegui enviar a agenda; tento de novo na próxima peça.")
+
+
+def cmd_vigiar(minutos):
+    """Fica de plantão por N minutos: a cada minuto publica tudo o que venceu.
+    O agendamento do GitHub atrasa horas em repositório pouco movimentado; o vigia não depende dele."""
+    fim = time.time() + minutos * 60
+    falhou = False
+    print(f"Vigia ligado por {minutos} min ({datetime.now(FUSO):%d/%m %H:%M}).")
+    while time.time() < fim:
+        subprocess.run(["git", "-C", str(AQUI), "pull", "-q", "--rebase"], capture_output=True)
+        agora = datetime.now(FUSO)
+        while any(p["estado"] == "pendente" and datetime.fromisoformat(p["quando"]) <= agora
+                  for p in carregar()["pecas"]):
+            antes = json.dumps(carregar(), sort_keys=True)
+            try:
+                cmd_rodar()
+            except SystemExit:
+                falhou = True
+            gravar_nuvem("publicador: agenda atualizada")
+            if json.dumps(carregar(), sort_keys=True) == antes:
+                break  # nada mudou: não fica em laço
+            time.sleep(20)  # respiro entre posts seguidos
+        time.sleep(60)
+    print("Vigia encerrado.")
+    if falhou:
+        sys.exit(1)
+
+
 # ---------------------------------------------------------------- token e conta
 def cmd_testar():
     c = ler_cred()
@@ -414,6 +458,8 @@ def main():
         cmd_status()
     elif cmd == "rodar":
         cmd_rodar(seco="--seco" in a)
+    elif cmd == "vigiar":
+        cmd_vigiar(int(a[1]) if len(a) > 1 else 330)
     elif cmd == "agora" and len(a) > 1:
         alterar(a[1], quando=datetime.now(FUSO).isoformat())
     elif cmd == "repetir" and len(a) > 1:

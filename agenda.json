@@ -1649,6 +1649,34 @@
       "media_id": null,
       "erro": null,
       "capa": "121.capa.jpg"
+    },
+    {
+      "id": "122",
+      "tipo": "reel",
+      "arquivos": [
+        "122.mp4"
+      ],
+      "legenda": "Feliz 2027! O plano de estudo que não morre em duas semanas 🎯\n\n1️⃣ Um alvo: um concurso ou uma área, e o último edital dele\n2️⃣ Um ciclo de estudos: mais tempo para as matérias com mais peso\n3️⃣ Questões da banca toda semana e um caderno de erros\n4️⃣ Uma meta que cabe na rotina: pouco, todo dia\n\nQuantas horas por dia você estuda?\nA) Até 2 horas\nB) Mais de 2 horas\nComenta aí 👇\n\nComenta MAPA que eu te mando 3 mapas mentais grátis 📩\nPersonagens fictícios. Narração com voz de IA.\n\n#concursopublico #concurseiro #concursos #estudarparaconcurso #editalaberto #planodeestudos #metas2027",
+      "quando": "2027-01-01T13:10:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null,
+      "capa": "122.capa.jpg"
+    },
+    {
+      "id": "123",
+      "tipo": "reel",
+      "arquivos": [
+        "123.mp4"
+      ],
+      "legenda": "Passou na prova? Em alguns concursos ainda tem o curso de formação 🎓\n\nExemplo real, ANPD:\n✅ 2ª etapa: curso de formação em Brasília, eliminatório e classificatório\n✅ 120 horas-aula, de segunda a sexta\n✅ Precisa de pelo menos 80% de frequência e 70% dos pontos na avaliação do curso\n✅ Durante o curso, auxílio financeiro na forma da lei\n\nNa Receita Federal, a 2ª etapa tem curso de formação e investigação social.\n\nDá pra se organizar pra isso?\nA) Consigo\nB) Seria difícil\nComenta aí 👇\n\nComenta MAPA que eu te mando 3 mapas mentais grátis 📩\nFonte: Edital nº 1 – ANPD (Cebraspe), item 14, e gov.br/receitafederal. Confira tudo no edital.\nPersonagens fictícios. Narração com voz de IA.\n\n#concursopublico #concurseiro #concursos #estudarparaconcurso #editalaberto #cursodeformacao #anpd #receitafederal",
+      "quando": "2027-01-02T13:10:00-03:00",
+      "estado": "pendente",
+      "tentativas": 0,
+      "media_id": null,
+      "erro": null,
+      "capa": "123.capa.jpg"
     }
   ]
 }

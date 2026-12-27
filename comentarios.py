@@ -46,6 +46,7 @@ MAPA_DM = (
     "🏦 Apostila CAIXA Técnico Bancário (pré-edital, 269 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-caixa/\n"
     "🏦 Apostila Banco do Brasil Escriturário (pré-edital, 316 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-bb/\n"
     "📘 Apostila de Português para Concursos (todas as bancas, 114 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-portugues/\n"
+    "📗 Apostila de Matemática e Raciocínio Lógico (todas as bancas, 98 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-matematica/\n"
     "⭐ Combo com os 3, R$ 39,90: " + LOJA + "/combo/\n"
     "📘 Português por Banca (20 mapas), R$ 19,90: " + LOJA + "/portugues/\n"
     "📗 Matemática e Raciocínio Lógico (18 mapas), R$ 19,90: " + LOJA + "/matematica/\n"

@@ -41,6 +41,7 @@ MAPA_DM = (
     "e a conta do chute no Cebraspe 👇\n{link}\n\n"
     "Se gostar, os materiais completos estão aqui:\n"
     "🏛️ Apostila Prefeitura de Contagem (155 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-contagem/\n"
+    "⚖️ Apostila TJ-SP Escrevente (275 páginas, com redação e simulado), R$ 47,00: " + LOJA + "/apostila-tjsp/\n"
     "⭐ Combo com os 3, R$ 39,90: " + LOJA + "/combo/\n"
     "📘 Português por Banca (20 mapas), R$ 19,90: " + LOJA + "/portugues/\n"
     "📗 Matemática e Raciocínio Lógico (18 mapas), R$ 19,90: " + LOJA + "/matematica/\n"

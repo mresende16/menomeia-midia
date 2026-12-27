@@ -1,6 +1,6 @@
 name: Responder comentários
 
-# Lê os comentários dos posts e responde votos A/B e elogios; quem comenta MAPA recebe a amostra no direct.
+# Lê os comentários dos posts e responde votos A/B e elogios; quem comenta MAPA recebe a amostra e quem comenta APOSTILA, os links das apostilas, no direct.
 # Dúvidas ficam para resposta humana (python comentarios.py pendentes, no computador).
 # O log é público: o script nunca imprime nome nem texto de quem comentou.
 on:

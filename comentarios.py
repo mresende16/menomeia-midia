@@ -1,7 +1,7 @@
 """Robô de comentários do @menomeiaconcurso.
 
   python comentarios.py testar      só lê: confere permissões, posts e comentários (não responde nada)
-  python comentarios.py rodar       responde votos A/B e elogios; quem comenta MAPA recebe a amostra no direct
+  python comentarios.py rodar       responde votos A/B e elogios; quem comenta MAPA recebe a amostra e quem comenta APOSTILA recebe os links das apostilas no direct
   python comentarios.py pendentes   (no computador) mostra as dúvidas que esperam resposta humana
 
 O repositório é público: o log e o comentarios.json guardam só IDs, nunca nome nem texto de quem comentou.
@@ -36,26 +36,36 @@ MAPA_PUBLICO = [
     "Te mandei no direct! 📩 Se não aparecer, olha em Solicitações de mensagem.",
     "Enviado no direct! 📩 Confere lá (às vezes cai em Solicitações).",
 ]
+APOSTILAS = (
+    "🏦 Banco do Brasil: " + LOJA + "/apostila-bb/\n"
+    "🏦 CAIXA: " + LOJA + "/apostila-caixa/\n"
+    "🏦 BNB: " + LOJA + "/apostila-bnb/\n"
+    "⚖️ TJ-SP Escrevente: " + LOJA + "/apostila-tjsp/\n"
+    "🏛️ Prefeitura de Contagem: " + LOJA + "/apostila-contagem/\n"
+    "📘 Português: " + LOJA + "/apostila-portugues/\n"
+    "📗 Matemática e RL: " + LOJA + "/apostila-matematica/\n"
+    "💻 Informática: " + LOJA + "/apostila-informatica/\n"
+)
+# A Meta só aceita resposta privada de até 1000 caracteres, e uma mensagem só por comentário.
 MAPA_DM = (
     "Oi! Aqui está a sua amostra grátis com 3 mapas mentais do Me Nomeia: crase, porcentagem "
     "e a conta do chute no Cebraspe 👇\n{link}\n\n"
-    "Se gostar, os materiais completos estão aqui:\n"
-    "🏛️ Apostila Prefeitura de Contagem (155 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-contagem/\n"
-    "⚖️ Apostila TJ-SP Escrevente (275 páginas, com redação e simulado), R$ 47,00: " + LOJA + "/apostila-tjsp/\n"
-    "🏦 Apostila BNB Analista Bancário (pré-edital, 157 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-bnb/\n"
-    "🏦 Apostila CAIXA Técnico Bancário (pré-edital, 269 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-caixa/\n"
-    "🏦 Apostila Banco do Brasil Escriturário (pré-edital, 316 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-bb/\n"
-    "📘 Apostila de Português para Concursos (todas as bancas, 114 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-portugues/\n"
-    "📗 Apostila de Matemática e Raciocínio Lógico (todas as bancas, 98 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-matematica/\n"
-    "💻 Apostila de Informática para Concursos (todas as bancas, 83 páginas, com simulado), R$ 47,00: " + LOJA + "/apostila-informatica/\n"
-    "⭐ Combo com os 3, R$ 39,90: " + LOJA + "/combo/\n"
-    "📘 Português por Banca (20 mapas), R$ 19,90: " + LOJA + "/portugues/\n"
-    "📗 Matemática e Raciocínio Lógico (18 mapas), R$ 19,90: " + LOJA + "/matematica/\n"
-    "💻 Informática por Banca (20 mapas), R$ 19,90: " + LOJA + "/informatica/\n"
-    "🃏 Flashcards de Revisão (120 cartões), R$ 19,90: " + LOJA + "/flashcards/\n"
-    "📙 Raio-X das Bancas, R$ 9,90: " + LOJA + "/bancas/\n\n"
+    "Se gostar, tem mapas mentais por matéria a partir de R$ 9,90 e apostilas completas a R$ 47,00 "
+    "(com mnemônicos, pegadinhas das bancas e simulado). Tudo aqui:\n" + LOJA + "/\n\n"
     "Qualquer dúvida, é só responder aqui. Bons estudos! 💛"
 )
+APOSTILA_DM = (
+    "Oi! Aqui estão as apostilas do Me Nomeia. Todas têm mnemônicos, pegadinhas das bancas e simulado no fim. "
+    "Cada uma sai por R$ 47,00 (até 12x), com o PDF na hora e garantia de 7 dias:\n" + APOSTILAS +
+    "\nTodos os materiais: " + LOJA + "/\n\n"
+    "Qualquer dúvida, é só responder aqui. Bons estudos! 💛"
+)
+APOSTILA_PUBLICO = [
+    "Te mandei os links das apostilas no direct! 📩 Se não aparecer, olha em Solicitações de mensagem.",
+    "Enviado no direct! 📩 Lá tem o link de cada apostila (às vezes cai em Solicitações).",
+]
+for _m in (MAPA_DM.format(link=AMOSTRA), APOSTILA_DM):
+    assert len(_m) <= 1000, f"direct com {len(_m)} caracteres (máximo 1000)"
 ELOGIOS = ("top", "otimo", "otima", "amei", "adorei", "show", "parabens", "massa", "incrivel", "muito bom",
            "muito boa", "obrigad", "valeu", "perfeito", "sensacional", "excelente", "demais", "ajudou", "maravilh")
 PERGUNTA = re.compile(r"\?|^(como|quando|qual|quais|quanto|onde|tem |vai |pode|sera|e o |e a |alguem)")
@@ -88,6 +98,8 @@ def opcoes_da_legenda(legenda):
 def classificar(texto, ops=None):
     t = norm(texto)
     sem_emoji = re.sub(r"[^\w\s?!.,()\[\]]", "", t).strip()
+    if re.search(r"\bapostilas?\b", t) and len(t) <= 80 and "?" not in t:
+        return "apostila", None
     if re.search(r"\bmapas?\b", t) and len(t) <= 80:
         return "mapa", None
     m = RE_VOTO.match(sem_emoji)
@@ -201,7 +213,7 @@ def cmd_rodar():
     tok, eu_nome = c["IG_TOKEN"], (eu.get("username") or "").lower()
     st = carregar()
     limite = datetime.now(timezone.utc) - timedelta(days=DIAS)
-    acoes, cont = 0, {"voto": 0, "elogio": 0, "mapa": 0, "pendente": 0, "erro": 0}
+    acoes, cont = 0, {"voto": 0, "elogio": 0, "mapa": 0, "apostila": 0, "pendente": 0, "erro": 0}
     for m in midias(ig, tok):
         if not m.get("comments_count"):
             continue
@@ -230,7 +242,10 @@ def cmd_rodar():
             if acoes >= MAX_ACOES:
                 break
             try:
-                if tipo == "mapa":
+                if tipo == "apostila":
+                    dm_privada(cid, APOSTILA_DM, ig, tok, st)
+                    responder(cid, escolher(APOSTILA_PUBLICO, cid), tok)
+                elif tipo == "mapa":
                     dm_privada(cid, MAPA_DM.format(link=AMOSTRA), ig, tok, st)
                     responder(cid, escolher(MAPA_PUBLICO, cid), tok)
                 elif tipo == "voto":

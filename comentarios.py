@@ -57,6 +57,7 @@ MAPA_DM = (
 APOSTILA_DM = (
     "Oi! Aqui estão as apostilas do Me Nomeia. Todas têm mnemônicos, pegadinhas das bancas e simulado no fim. "
     "Cada uma sai por R$ 47,00 (até 12x), com o PDF na hora e garantia de 7 dias:\n" + APOSTILAS +
+    "\n📝 Para treinar: cadernos com 250 questões e gabarito comentado de cada apostila, R$ 29,90 cada, na loja."
     "\nTodos os materiais: " + LOJA + "/\n\n"
     "Qualquer dúvida, é só responder aqui. Bons estudos! 💛"
 )

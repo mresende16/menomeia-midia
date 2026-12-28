@@ -393,10 +393,11 @@
       ],
       "legenda": "",
       "quando": "2026-12-28T16:50:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18144357535635869",
+      "erro": null,
+      "publicado": "2026-12-28T16:51:08.558561-03:00"
     },
     {
       "id": "028-story",

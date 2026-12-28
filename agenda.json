@@ -421,10 +421,11 @@
       ],
       "legenda": "",
       "quando": "2026-12-28T19:30:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 1,
-      "media_id": null,
-      "erro": "HTTP 400 Não foi possível encontrar a mídia com 18.099.982.280.244.545."
+      "media_id": "17933743680441615",
+      "erro": null,
+      "publicado": "2026-12-28T19:31:03.743414-03:00"
     },
     {
       "id": "030-story",

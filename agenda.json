@@ -492,10 +492,11 @@
       ],
       "legenda": "",
       "quando": "2026-12-29T12:40:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18113006281979200",
+      "erro": null,
+      "publicado": "2026-12-29T12:40:21.526615-03:00"
     },
     {
       "id": "035-story",

@@ -1896,10 +1896,11 @@
       ],
       "legenda": "",
       "quando": "2026-12-29T16:15:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18448267966194739",
+      "erro": null,
+      "publicado": "2026-12-29T16:16:06.494668-03:00"
     },
     {
       "id": "135-story",

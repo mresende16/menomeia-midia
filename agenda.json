@@ -661,10 +661,11 @@
       ],
       "legenda": "",
       "quando": "2026-12-30T15:40:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18137404390752268",
+      "erro": null,
+      "publicado": "2026-12-30T15:40:38.115543-03:00"
     },
     {
       "id": "047-story",

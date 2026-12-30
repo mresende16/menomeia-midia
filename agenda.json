@@ -1973,10 +1973,11 @@
       ],
       "legenda": "",
       "quando": "2026-12-30T16:15:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18122469713593528",
+      "erro": null,
+      "publicado": "2026-12-30T16:15:24.237137-03:00"
     },
     {
       "id": "139-story",

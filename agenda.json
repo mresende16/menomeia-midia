@@ -101,10 +101,11 @@
       ],
       "legenda": "Edital saiu? As primeiras 48 horas decidem se você começa organizado ou perdido.\nNo carrossel: 5 passos, das datas ao ciclo de estudo da semana.\nCapa ilustrada com IA.\nSalve pro próximo edital.\n\n#concursopublico #concurseiro #edital #metododeestudo #estudarparaconcurso",
       "quando": "2026-12-30T12:00:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18128293028471649",
+      "erro": null,
+      "publicado": "2026-12-30T12:02:05.204123-03:00"
     },
     {
       "id": "007",

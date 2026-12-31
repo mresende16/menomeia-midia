@@ -2068,10 +2068,11 @@
       ],
       "legenda": "",
       "quando": "2026-12-31T19:05:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "17916753579605524",
+      "erro": null,
+      "publicado": "2026-12-31T19:05:22.020610-03:00"
     },
     {
       "id": "144",

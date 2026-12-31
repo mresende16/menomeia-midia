@@ -801,10 +801,11 @@
       ],
       "legenda": "",
       "quando": "2026-12-31T15:40:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18168281368511811",
+      "erro": null,
+      "publicado": "2026-12-31T15:40:34.723258-03:00"
     },
     {
       "id": "057-story",

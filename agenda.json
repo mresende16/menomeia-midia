@@ -955,10 +955,11 @@
       ],
       "legenda": "",
       "quando": "2027-01-01T16:50:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18134379118885077",
+      "erro": null,
+      "publicado": "2027-01-01T16:50:09.807966-03:00"
     },
     {
       "id": "068-story",

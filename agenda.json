@@ -899,10 +899,11 @@
       ],
       "legenda": "",
       "quando": "2027-01-01T11:20:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "17890187331660371",
+      "erro": null,
+      "publicado": "2027-01-01T11:21:04.336659-03:00"
     },
     {
       "id": "064-story",

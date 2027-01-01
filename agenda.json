@@ -2145,10 +2145,11 @@
       ],
       "legenda": "",
       "quando": "2027-01-01T19:05:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18139019803763873",
+      "erro": null,
+      "publicado": "2027-01-01T19:05:37.903819-03:00"
     },
     {
       "id": "148",

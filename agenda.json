@@ -1011,10 +1011,11 @@
       ],
       "legenda": "",
       "quando": "2027-01-02T09:00:00-03:00",
-      "estado": "pendente",
+      "estado": "ok",
       "tentativas": 0,
-      "media_id": null,
-      "erro": null
+      "media_id": "18066197807636616",
+      "erro": null,
+      "publicado": "2027-01-02T09:00:48.124625-03:00"
     },
     {
       "id": "072-story",
